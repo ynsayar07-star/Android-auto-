@@ -1,6 +1,6 @@
 YAML
 
-name: Build Auto Asistan APK
+name:Build Auto Asistan APK
 
 'on':
   workflow_dispatch:
