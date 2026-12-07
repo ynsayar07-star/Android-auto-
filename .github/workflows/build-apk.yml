@@ -21,7 +21,7 @@ jobs:
           java-version: '17'
 
       - name: Android SDK
-        uses: android-actions/setup-android@v5
+        uses: android-actions/setup-android@v3
 
       - name: Android araçları
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
