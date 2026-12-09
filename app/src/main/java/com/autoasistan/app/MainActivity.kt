@@ -1,4 +1,3 @@
-Kotlin
 
 package com.autoasistan.app
 
@@ -89,11 +88,16 @@ fun AutoAsistanHome() {
                 shape = RoundedCornerShape(22.dp)
             ) {
                 Column(Modifier.padding(18.dp)) {
-                    Text("NAVİGASYON", color = Accent,
-                        fontWeight = FontWeight.Bold)
+                    Text(
+                        "NAVİGASYON",
+                        color = Accent,
+                        fontWeight = FontWeight.Bold
+                    )
                     Spacer(Modifier.height(8.dp))
-                    Text("Google Maps ile yol tarifi",
-                        color = Color.White)
+                    Text(
+                        "Google Maps ile yol tarifi",
+                        color = Color.White
+                    )
                     Spacer(Modifier.height(12.dp))
                     Button(onClick = {
                         val intent = Intent(
@@ -118,8 +122,11 @@ fun AutoAsistanHome() {
                 }
             }
 
-            Text("HIZLI ERİŞİM", color = Muted,
-                fontWeight = FontWeight.Bold)
+            Text(
+                "HIZLI ERİŞİM",
+                color = Muted,
+                fontWeight = FontWeight.Bold
+            )
 
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 FeatureTile(
@@ -173,6 +180,50 @@ fun AutoAsistanHome() {
                 color = Muted,
                 fontSize = 11.sp
             )
+        }
+    }
+}
+
+@Composable
+fun FeatureTile(
+    title: String,
+    subtitle: String,
+    icon: ImageVector,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
+) {
+    Card(
+        onClick = onClick,
+        modifier = modifier,
+        colors = CardDefaults.cardColors(
+            containerColor = Panel
+        ),
+        shape = RoundedCornerShape(20.dp)
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Icon(
+                icon,
+                contentDescription = null,
+                tint = Accent,
+                modifier = Modifier.size(28.dp)
+            )
+            Text(
+                title,
+                color = Color.White,
+                fontWeight = FontWeight.Bold
+            )
+            Text(
+                subtitle,
+                color = Muted,
+                fontSize = 11.sp
+            )
+        }
+    }
+}
+
         }
     }
 }
