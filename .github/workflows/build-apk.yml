@@ -32,7 +32,7 @@ jobs:
           unzip -q gradle-8.9-bin.zip
 
       - name: APK oluştur
-        run: ./gradle-8.9/bin/gradle assembleDebug
+        run: ./gradle-8.9/bin/gradle assembleDebug --stacktrace
 
       - name: APK kaydet
         uses: actions/upload-artifact@v4
