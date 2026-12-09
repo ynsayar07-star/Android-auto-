@@ -223,37 +223,3 @@ fun FeatureTile(
         }
     }
 }
-
-        }
-    }
-}
-
-@Composable
-fun FeatureTile(
-    title: String,
-    subtitle: String,
-    icon: ImageVector,
-    modifier: Modifier = Modifier,
-    onClick: () -> Unit
-) {
-    Card(
-        onClick = onClick,
-        modifier = modifier,
-        colors = CardDefaults.cardColors(
-            containerColor = Panel
-        ),
-        shape = RoundedCornerShape(20.dp)
-    ) {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            Icon(icon, null, tint = Accent,
-                modifier = Modifier.size(28.dp))
-            Text(title, color = Color.White,
-                fontWeight = FontWeight.Bold)
-            Text(subtitle, color = Muted,
-                fontSize = 11.sp)
-        }
-    }
-}
